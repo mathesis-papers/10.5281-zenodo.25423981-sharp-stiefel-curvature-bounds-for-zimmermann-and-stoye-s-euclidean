@@ -1,0 +1,66 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 72053,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "55e5927eb685c9fd13b81c45c3df4521e3db5ba09900edba85ce88ec7dacaf16",
+      "sha256": "55e5927eb685c9fd13b81c45c3df4521e3db5ba09900edba85ce88ec7dacaf16"
+    },
+    "source": {
+      "bytes": 9349,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "6519386d7849c86d3e05bc256c7b08cbc5b33f0be84e044736bc93d22aa6dea7",
+      "sha256": "6519386d7849c86d3e05bc256c7b08cbc5b33f0be84e044736bc93d22aa6dea7"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove Zimmermann and Stoye's Conjecture 1 (arXiv:2403.01879v3, §3.3, p. 17), which asserts sharp Euclidean sectional curvature bounds −1/2 and 1/2 on the real Stiefel manifold St(n,n−1) for every n≥4. Diagonalizing the Gram matrix of the two normal rows reduces the upper bound to a sum-of-squares deficit and identifies the extremal planes. The same calculation gives the sharp range [1−3β/2, β/2] for the β-metric when β≥1 and an explicit gap below the upper bound of Stoye et al. for 1/3<β<2/3.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": null,
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 72053,
+      "sha256": "55e5927eb685c9fd13b81c45c3df4521e3db5ba09900edba85ce88ec7dacaf16",
+      "url": "/api/v1/collected-papers/zs2403/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T17:17:13.894627683Z",
+    "record": "zs2403",
+    "repository_name": "10.5281-zenodo.25423981-sharp-stiefel-curvature-bounds-for-zimmermann-and-stoye-s-euclidean",
+    "source": {
+      "bytes": 9349,
+      "sha256": "6519386d7849c86d3e05bc256c7b08cbc5b33f0be84e044736bc93d22aa6dea7",
+      "url": "/api/v1/collected-papers/zs2403/files/source?version=3"
+    },
+    "title": "Sharp Stiefel curvature bounds for Zimmermann and Stoye's Euclidean conjecture",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T17:17:13.894627683Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "zs2403"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25423981-sharp-stiefel-curvature-bounds-for-zimmermann-and-stoye-s-euclidean/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25423981-sharp-stiefel-curvature-bounds-for-zimmermann-and-stoye-s-euclidean/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25423981-sharp-stiefel-curvature-bounds-for-zimmermann-and-stoye-s-euclidean",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25423981-sharp-stiefel-curvature-bounds-for-zimmermann-and-stoye-s-euclidean/",
+  "slides": [],
+  "version": 3,
+  "visualizations": [],
+  "work": "zs2403"
+}

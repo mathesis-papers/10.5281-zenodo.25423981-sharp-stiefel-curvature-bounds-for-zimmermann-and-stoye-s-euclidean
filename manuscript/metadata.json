@@ -1,0 +1,15 @@
+{
+  "id": "zs2403",
+  "revision": 3,
+  "problem_ids": ["zs2403"],
+  "topic": "Zimmermann–Stoye Conjecture 1 on Euclidean sectional curvature",
+  "title": "Sharp Stiefel curvature bounds for Zimmermann and Stoye's Euclidean conjecture",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We prove Zimmermann and Stoye's Conjecture 1 (arXiv:2403.01879v3, §3.3, p. 17), which asserts sharp Euclidean sectional curvature bounds −1/2 and 1/2 on the real Stiefel manifold St(n,n−1) for every n≥4. Diagonalizing the Gram matrix of the two normal rows reduces the upper bound to a sum-of-squares deficit and identifies the extremal planes. The same calculation gives the sharp range [1−3β/2, β/2] for the β-metric when β≥1 and an explicit gap below the upper bound of Stoye et al. for 1/3<β<2/3.",
+  "summary": "ZimmermannStoyeCodimensionOneCurvature.result proves both bounds and attainment for Euclidean orthonormal tangent blocks in dimensions n≥4. Written proofs give the geometric identification, the Euclidean equality cases, the weighted estimates and the injectivity-radius extension.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://raw.githubusercontent.com/the-omega-institute/trureturing/7aa7e6a73b9d0bde495be6901b10f78a1235beb0/D5/S3/Geometry/Riemannian/ZimmermannStoyeCodimensionOneCurvature.lean"
+}

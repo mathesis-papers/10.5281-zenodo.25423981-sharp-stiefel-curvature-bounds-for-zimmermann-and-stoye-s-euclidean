@@ -1,0 +1,156 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:zs2403:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": null,
+      "lineage": "collected:zs2403:s1",
+      "macros": {
+        "\\F": "\\mathrm F",
+        "\\St": "\\operatorname{St}",
+        "\\norm": "\\lVert #1\\rVert_{\\F}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zs2403",
+      "scope": "in_scope",
+      "statement": "Let $n\\ge4$. At every point of $\\St(n,n-1)$, the minimum and maximum of\nthe Euclidean sectional curvature over tangent two-planes are $-1/2$\nand $1/2$, respectively.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp Stiefel curvature bounds for Zimmermann and Stoye's Euclidean conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "zs2403"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:zs2403:3:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": null,
+      "lineage": "collected:zs2403:s2",
+      "macros": {
+        "\\F": "\\mathrm F",
+        "\\St": "\\operatorname{St}",
+        "\\norm": "\\lVert #1\\rVert_{\\F}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zs2403",
+      "scope": "in_scope",
+      "statement": "At $U_0$, the lower endpoint occurs exactly on planes with zero skew blocks.\nThe upper endpoint occurs exactly on planes spanned by a pure unit\nrow $(0;b)$ and a pure skew block $(C;0)$ with\n$C=(b^\\top v-v^\\top b)/\\sqrt2$, where $b,v$ are orthonormal rows.\nEvery value between the two endpoints occurs at each point.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp Stiefel curvature bounds for Zimmermann and Stoye's Euclidean conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "zs2403"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:zs2403:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": null,
+      "lineage": "collected:zs2403:s3",
+      "macros": {
+        "\\F": "\\mathrm F",
+        "\\St": "\\operatorname{St}",
+        "\\norm": "\\lVert #1\\rVert_{\\F}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zs2403",
+      "scope": "in_scope",
+      "statement": "For $n\\ge3$ and $\\beta\\ge1$, the sectional curvature range at every point\nof $\\St(n,n-1)$ with the $\\beta$-metric is $[1-3\\beta/2,\\,\\beta/2]$.\nFor $n\\ge3$ and $1/3\\le\\beta\\le2/3$, one has\n$K_\\beta\\le 7/(18\\beta)<1/(2\\beta)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp Stiefel curvature bounds for Zimmermann and Stoye's Euclidean conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "zs2403"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:zs2403:3:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": null,
+      "lineage": "collected:zs2403:s4",
+      "macros": {
+        "\\F": "\\mathrm F",
+        "\\St": "\\operatorname{St}",
+        "\\norm": "\\lVert #1\\rVert_{\\F}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zs2403",
+      "scope": "in_scope",
+      "statement": "For $n\\ge3$ and $\\beta\\ge1$, on $\\St(n,n-1)$ with the $\\beta$-metric,\nthe conjugate radius is at least\n$\\pi\\sqrt{2/\\beta}$. For $1\\le\\beta\\le2$, the injectivity radius is $\\pi$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp Stiefel curvature bounds for Zimmermann and Stoye's Euclidean conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "zs2403"
+    }
+  ]
+}

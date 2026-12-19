@@ -1,0 +1,275 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp Stiefel curvature bounds for Zimmermann and Stoye's Euclidean conjecture},pdfauthor={Haobo Ma and Wenlin Zhang},pdfsubject={Stiefel manifolds, CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\St}{\operatorname{St}}
+\newcommand{\F}{\mathrm F}
+\newcommand{\norm}[1]{\lVert #1\rVert_{\F}}
+\title{Sharp Stiefel curvature bounds for Zimmermann and Stoye's Euclidean conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{16 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove Zimmermann and Stoye's Conjecture~1
+(arXiv:2403.01879v3, \S3.3, p.~17 \cite{ZS}),
+which asserts sharp Euclidean sectional curvature bounds $-1/2$ and $1/2$
+on the real Stiefel manifold $\St(n,n-1)$ for every $n\ge4$.
+Diagonalizing the Gram matrix of the two normal rows reduces the upper
+bound to a sum-of-squares deficit and identifies the extremal planes.
+The same calculation gives the sharp range $[1-3\beta/2,\beta/2]$
+for the $\beta$-metric when $\beta\ge1$ and an explicit gap below the
+upper bound of Stoye et al. for $1/3<\beta<2/3$.
+\end{abstract}
+
+\noindent
+In codimension one, Zimmermann and Stoye \cite[Theorem~10]{ZS} prove
+the sharp Euclidean lower bound $-1/2$ and an upper bound $2/3$. Padding
+their $\St(3,2)$ example gives curvature $1/2$ in every larger dimension.
+The missing part of Conjecture~1 is the upper bound $1/2$.
+Nguyen \cite[Proposition~1 and Table~2]{Nguyen} gives the exact weighted
+range for $\St(3,2)$ and finds planes realizing the proposed endpoints
+in higher dimensions.
+For $1/3<\beta<2/3$, Stoye et al.\ \cite[Appendix~B]{SMARZ} give an upper
+bound of $1/(2\beta)$ and ask whether it is sharp. Their proof already
+implies strictness. We give the uniform quantitative bound $7/(18\beta)$
+as a direct consequence of the row calculation.
+
+\begin{theorem}\label{thm:main}
+Let $n\ge4$. At every point of $\St(n,n-1)$, the minimum and maximum of
+the Euclidean sectional curvature over tangent two-planes are $-1/2$
+and $1/2$, respectively.
+\end{theorem}
+
+\section{The two normal rows}
+Write $\St(n,p)=\{U\in\mathbb R^{n\times p}:U^\top U=I_p\}$.
+Set $p=n-1$ and $U_0=\left(\begin{smallmatrix} I_p\\0\end{smallmatrix}\right)$.
+Left multiplication by $O(n)$ acts isometrically and transitively for the
+induced Frobenius metric, since every frame extends to an orthogonal matrix.
+Differentiating $U^\top U=I_p$ gives the tangent blocks $X=(A;b)$ and
+$Y=(C;d)$, where $A,C$ are real skew matrices and $b,d$ are rows.
+Conversely, every such block is tangent: it is the derivative at zero of
+$\exp(tH)U_0$ with $H=\left(\begin{smallmatrix}A&-b^\top\\b&0\end{smallmatrix}\right)$
+(and likewise for $Y$).
+
+Take $X,Y$ Frobenius-orthonormal. With
+$D=b^\top d-d^\top b$, the Euclidean curvature formula
+\cite[Eq.~(26)]{ZS} reduces to
+\begin{equation}\label{eq:curv}
+K=\norm{bC-dA}^2-\tfrac12\norm{D}^2+
+  \tfrac14\norm{[A,C]+D}^2,
+\end{equation}
+since $bd^\top-db^\top=0$ for rows. An orthogonal change of basis in
+the tangent plane diagonalizes the $2\times2$ Gram matrix of $(b,d)$,
+so their new rows are orthogonal. For $Q\in O(p)$ the ambient isometry
+$U\mapsto\operatorname{diag}(Q^\top,1)UQ$ fixes $U_0$ and sends
+$(A;b)$ to $(Q^\top A Q;bQ)$. Choosing its first two columns along
+the nonzero row directions, with any orthogonal completion when a row
+vanishes, gives $b=r e_1^\top$, $d=s e_2^\top$ with $r,s\ge0$.
+These two changes preserve curvature and orthonormality.
+
+Write $a=\norm A$, $c=\norm C$; thus $a^2+r^2=c^2+s^2=1$.
+Let $A_i,C_i$ denote rows. We have $D=rs(E_{12}-E_{21})$,
+$\norm D^2=2r^2s^2$ and, by skew symmetry,
+$[A,C]_{12}=\langle C_1,A_2\rangle-\langle A_1,C_2\rangle$.
+Consequently $\langle[A,C],D\rangle_{\F}=2rs[A,C]_{12}$.
+Expanding \eqref{eq:curv} combines this term with the cross term in
+$\norm{rC_1-sA_2}^2$ to give
+\begin{equation}\label{eq:expanded}
+\begin{aligned}
+K={}&\tfrac14\norm{[A,C]}^2+r^2\norm{C_1}^2+s^2\norm{A_2}^2\\
+ &-rs\bigl(\langle C_1,A_2\rangle+\langle A_1,C_2\rangle\bigr)
+ -\tfrac12 r^2s^2.
+\end{aligned}
+\end{equation}
+
+For a skew matrix each above-diagonal square contributes twice to the
+Frobenius norm squared. Thus $\norm{C_1}^2\le c^2/2$ and
+$\norm{A_2}^2\le a^2/2$. In the sum of inner products in
+\eqref{eq:expanded} the coordinates $1,2$ vanish by the zero diagonal.
+The entries in columns $k>2$ of rows $1,2$ are distinct above-diagonal
+entries. Cauchy--Schwarz on these two row tails, with one pair of rows
+swapped, gives
+\begin{equation}\label{eq:cross}
+|\langle C_1,A_2\rangle|+|\langle A_1,C_2\rangle|
+\le \tfrac12 ac.
+\end{equation}
+
+\section{Bounds and equality examples}
+We also use the skew-matrix commutator estimate
+$\norm{[A,C]}\le ac$ (see Ge~\cite[Lemma~2.5]{Ge}). Choose an orthonormal complex
+eigenbasis $u_i$ of $A$, with eigenvalues $\mathrm i\lambda_i$.
+In the complex space of transpose-skew matrices, the matrices
+$(u_i u_j^\top-u_j u_i^\top)/\sqrt{2}$, $i<j$, form a Frobenius-orthonormal
+basis: they are images of the coordinate skew basis by the unitary
+congruence $M\mapsto UMU^\top$, where $U$ has columns $u_i$.
+Since $A^\top=-A$, the commutator acts on each basis matrix by multiplication
+by $\mathrm i(\lambda_i+\lambda_j)$. The nonzero real $\lambda_i$ occur
+in opposite pairs because $A$ is real. If two nonzero eigenvalues have
+the same sign, they have opposite counterparts at distinct indices
+and $(\lambda_i+\lambda_j)^2\le2(\lambda_i^2+\lambda_j^2)\le a^2$.
+In the other cases $(\lambda_i+\lambda_j)^2\le\lambda_i^2+\lambda_j^2\le a^2$.
+Summing the squared basis coefficients proves the estimate.
+
+Apply this estimate, the row bounds and \eqref{eq:cross} in
+\eqref{eq:expanded}. Using $(a^2+r^2)(c^2+s^2)=1$ gives
+\begin{align*}
+ K&\le \tfrac14 a^2c^2+\tfrac12(r^2c^2+s^2a^2)+\tfrac12 acrs
+        -\tfrac12 r^2s^2\\
+  &=\tfrac12-(rs-ac/4)^2-3a^2c^2/16\le\tfrac12.
+\end{align*}
+For the lower bound, drop the nonnegative squares in
+\eqref{eq:expanded} and apply \eqref{eq:cross} to obtain
+$K\ge -rs(ac+rs)/2\ge-1/2$, since $0\le rs\le1$ and
+$ac+rs\le\sqrt{(a^2+r^2)(c^2+s^2)}=1$.
+
+For the lower endpoint, use $A=C=0$, $b=e_1^\top$ and $d=e_2^\top$;
+then \eqref{eq:curv} gives $-\norm D^2/4=-1/2$.
+For the upper endpoint, use $A=0$, $d=0$, $b=e_1^\top$ and
+$C=(E_{12}-E_{21})/\sqrt{2}$; then only $\norm{bC}^2=1/2$ remains.
+Both pairs are Frobenius-orthonormal. Transitivity transfers the examples
+to every base point, proving Theorem~\ref{thm:main}.
+
+\begin{corollary}\label{cor:equality}
+At $U_0$, the lower endpoint occurs exactly on planes with zero skew blocks.
+The upper endpoint occurs exactly on planes spanned by a pure unit
+row $(0;b)$ and a pure skew block $(C;0)$ with
+$C=(b^\top v-v^\top b)/\sqrt2$, where $b,v$ are orthonormal rows.
+Every value between the two endpoints occurs at each point.
+\end{corollary}
+\begin{proof}
+Equality in the lower estimate requires $rs=1$, hence $a=c=0$.
+Equality in the upper estimate requires $ac=rs=0$. The normalization then
+gives one pure unit row and one unit skew block. In coordinates with
+$b=e_1^\top$, equality in the row bound means that all skew entries outside
+the first row and column vanish. Skew symmetry and unit norm give the stated
+form. Substitution gives equality for both types. With the displayed upper
+endpoint block $C$, pair $(0;e_1^\top)$ with
+$(\sqrt t\,C;\sqrt{1-t}\,e_2^\top)$ for $0\le t\le1$.
+Equation~\eqref{eq:curv} gives $K=t-1/2$. Transitivity gives the range at
+every point.
+\end{proof}
+
+\section{Other weights on the skew blocks}
+For $\beta>0$, the metric at $U$ has squared norm
+$\norm X^2+(\beta-1)\norm{U^\top X}^2$, which at $U_0$ is
+$\beta\norm A^2+\norm b^2$. The orthogonal actions of Section~1
+preserve this norm. For a $\beta$-orthonormal pair we may again write
+$b=r e_1^\top$ and $d=s e_2^\top$. Set
+$u=\sqrt\beta\,a$, $v=\sqrt\beta\,c$, $x=uv$, and $y=rs$.
+Then $u^2+r^2=v^2+s^2=1$ and $x+y\le1$.
+Put $P=\langle C_1,A_2\rangle$ and $Q=\langle A_1,C_2\rangle$.
+Using the one-row specialization of \cite[Eq.~(6.1) and Appendix~B]{SMARZ}
+and $[A,C]_{12}=P-Q$ gives
+\begin{equation}\label{eq:beta}
+\begin{aligned}
+K_\beta={}&\tfrac\beta4\norm{[A,C]}^2
+   +\beta^2(r^2\norm{C_1}^2+s^2\norm{A_2}^2)
+   +(1-3\beta/2)y^2\\
+ &+\beta y\bigl((2\beta-3)P+(3-4\beta)Q\bigr).
+\end{aligned}
+\end{equation}
+The mixed term follows by adding $-2\beta^2yP$ from the row square to
+$\beta(4\beta-3)y(P-Q)$ from the pairing with $D$.
+Write $m=\max\{|2\beta-3|,|3-4\beta|\}$. By \eqref{eq:cross} the
+mixed term has absolute value at most $mxy/2$. Bounding the squares
+as before gives
+\begin{equation}\label{eq:beta-upper}
+K_\beta\le \tfrac{x^2}{4\beta}
++\tfrac\beta2(1-x^2-y^2)+(1-3\beta/2)y^2+\tfrac{m}{2}xy.
+\end{equation}
+
+\begin{corollary}\label{cor:weights}
+For $n\ge3$ and $\beta\ge1$, the sectional curvature range at every point
+of $\St(n,n-1)$ with the $\beta$-metric is $[1-3\beta/2,\,\beta/2]$.
+For $n\ge3$ and $1/3\le\beta\le2/3$, one has
+$K_\beta\le 7/(18\beta)<1/(2\beta)$.
+\end{corollary}
+\begin{proof}
+For $\beta\ge1$, $m=4\beta-3$. The deficit of the right side of
+\eqref{eq:beta-upper} from $\beta/2$ is
+\[
+ (y-x/4)^2+3x^2/16+\tfrac{\beta-1}{2}(x-2y)^2
+ +\tfrac{\beta-1}{4\beta}x^2\ge0.
+\]
+For the lower bound, drop the squares in \eqref{eq:beta} and put
+$L=3\beta/2-1$. Since $m/2\le2L$, this gives
+$K_\beta\ge -Ly^2-2Lxy\ge-L(x+y)^2\ge-L$.
+Rescale the pure skew block $C$ in the upper example by $1/\sqrt\beta$.
+The same one-parameter family now gives
+$K_\beta=t\beta/2+(1-t)(1-3\beta/2)$. It uses only coordinates $1$ and
+$2$, so it also works for $n=3$, where it recovers Nguyen's range for
+$\beta\ge1$ \cite[Proposition~1]{Nguyen}.
+
+For $1/3\le\beta\le2/3$, $m=3-2\beta$. Both $\beta/2$ and $1-3\beta/2$
+are at most $1/(4\beta)$, since $2\beta^2\le1$ and
+$6\beta^2-4\beta+1>0$. The first three terms in
+\eqref{eq:beta-upper} are therefore at most $1/(4\beta)$, as their
+weights are nonnegative and sum to one. Now $xy\le1/4$ and
+$\beta(3-2\beta)\le10/9$, giving the stated bound.
+\end{proof}
+
+\begin{corollary}\label{cor:radius}
+For $n\ge3$ and $\beta\ge1$, on $\St(n,n-1)$ with the $\beta$-metric,
+the conjugate radius is at least
+$\pi\sqrt{2/\beta}$. For $1\le\beta\le2$, the injectivity radius is $\pi$.
+\end{corollary}
+\begin{proof}
+The first assertion follows from the upper curvature bound $\beta/2$ and
+curvature comparison \cite[Eq.~(2.2)]{SMARZ}. For $1\le\beta\le2$, the
+conjugate radius is thus at least $\pi$. The shortest geodesic loop has
+length $2\pi$ by \cite[Theorem~3.4]{SMARZ}, so Klingenberg's formula
+\cite[Eq.~(2.1)]{SMARZ} gives the result. This extends the exact
+injectivity-radius formula of \cite[Theorem~7.2]{SMARZ} from $\beta=1$
+through $\beta=2$.
+\end{proof}
+
+\paragraph{Formal statement.}
+Sirui Lu's \href{https://github.com/the-omega-institute/trureturing/blob/7aa7e6a73b9d0bde495be6901b10f78a1235beb0/D5/S3/Geometry/Riemannian/ZimmermannStoyeCodimensionOneCurvature.lean\#L978}{Lean declaration}
+\newline\mbox{\nolinkurl{ZimmermannStoyeCodimensionOneCurvature.result}} proves both bounds
+and attainment for \eqref{eq:curv} on orthonormal tangent blocks.
+Equation~(26) of \cite{ZS} and Section~1 give the geometric identification.
+Corollaries~\ref{cor:equality}--\ref{cor:radius} are established by
+the written proofs above.
+
+\begin{thebibliography}{9}
+\bibitem{Ge} J. Ge, \emph{DDVV-type inequality for skew-symmetric matrices
+and Simons-type inequality for Riemannian submersions}, Adv. Math. 251
+(2014), 62--86. \href{https://doi.org/10.1016/j.aim.2013.10.010}{DOI: 10.1016/j.aim.2013.10.010}.
+\bibitem{Nguyen} D. Nguyen, \emph{Curvatures of Stiefel manifolds with
+deformation metrics}, J. Lie Theory 32 (2022), 563--600.
+\href{https://arxiv.org/abs/2105.01834}{arXiv:2105.01834}.
+\bibitem{SMARZ} J. Stoye, S. Mataigne, P.-A. Absil and R. Zimmermann,
+\emph{Shortest geodesic loops, sectional curvature, and injectivity radius of
+the Stiefel manifold}, BIT Numer. Math. 66 (2026), article 42.
+\href{https://doi.org/10.1007/s10543-026-01141-9}{DOI: 10.1007/s10543-026-01141-9}.
+Locators refer to \href{https://arxiv.org/abs/2511.01563v2}{arXiv:2511.01563v2}.
+\bibitem{ZS} R. Zimmermann and J. Stoye, \emph{High Curvature Means Low Rank:
+On the Sectional Curvature of Grassmann and Stiefel Manifolds and the
+Underlying Matrix Trace Inequalities}, SIAM J. Matrix Anal. Appl. 46
+(2025), 748--779. \href{https://doi.org/10.1137/24M1655755}{DOI: 10.1137/24M1655755};
+locators refer to \href{https://arxiv.org/abs/2403.01879v3}{arXiv:2403.01879v3}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
